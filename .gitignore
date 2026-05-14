@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+
+# Build outputs
+x64/
+Debug/
+Release/
+
+# C++ build files
+*.obj
+*.exe
+*.pdb
+
+# User files
+*.user
+*.VC.db
+*.opendb
